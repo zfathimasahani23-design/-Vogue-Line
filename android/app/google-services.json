@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "176180124840",
+    "project_id": "vogue-line",
+    "storage_bucket": "vogue-line.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:176180124840:android:3c2f6ac4617ade5c9bb69d",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkjKczdQKwF2q5LQFktMehXMe7rxdO3OE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
